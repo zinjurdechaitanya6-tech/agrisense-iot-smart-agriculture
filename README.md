@@ -58,16 +58,20 @@ The platform is built with a simulator-first workflow so the complete software s
 
 ## Screenshots and Visual Overview
 
-Add screenshots to the `images/` directory using the filenames below to display them directly in this README:
+### Live Greenhouse Dashboard (Sensor Cards and Controls)
+![AgriSense Dashboard Overview](images/dashboard-overview.png)
 
-### System Architecture
-![AgriSense Architecture](images/architecture.png)
-
-### Live Greenhouse Dashboard
-![AgriSense Dashboard](images/dashboard.png)
+### Live Dashboard Charts and Correlation
+![AgriSense Dashboard Charts](images/dashboard-charts.png)
 
 ### Historical Analytics, Pump Timeline, and Water Usage Estimate
 ![AgriSense Analytics](images/analytics.png)
+
+### Devices Management
+![AgriSense Devices](images/devices.png)
+
+### Automation Rules and Hysteresis Configuration
+![AgriSense Automation](images/automation.png)
 
 ### Safety Alerts and Operator Acknowledgement
 ![AgriSense Alerts](images/alerts.png)
