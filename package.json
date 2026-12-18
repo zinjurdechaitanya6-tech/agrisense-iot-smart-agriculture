@@ -1,0 +1,22 @@
+{
+  "name": "agrisense",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/backend",
+    "apps/simulator",
+    "apps/frontend"
+  ],
+  "scripts": {
+    "build:backend": "npm --workspace=apps/backend run build",
+    "build:simulator": "npm --workspace=apps/simulator run build",
+    "build:frontend": "npm --workspace=apps/frontend run build",
+    "build": "npm run build:backend && npm run build:simulator && npm run build:frontend",
+    "test:backend": "npm --workspace=apps/backend run test",
+    "test:frontend": "npm --workspace=apps/frontend run test",
+    "test:e2e": "npm --workspace=apps/backend run test:e2e",
+    "start:backend": "npm --workspace=apps/backend run start:dev",
+    "start:simulator": "npm --workspace=apps/simulator run start",
+    "start:frontend": "npm --workspace=apps/frontend run dev"
+  }
+}

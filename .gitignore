@@ -1,0 +1,39 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# TLS Private Keys & Generated Certificates
+infra/mosquitto/certs/*.key
+infra/mosquitto/certs/*.crt
+infra/mosquitto/certs/*.csr
+infra/mosquitto/certs/*.srl
+infra/mosquitto/certs/*.pem
+infra/mosquitto/certs/*.cnf
+
+# Mosquitto Generated Auth & Runtime Data
+infra/mosquitto/config/pwfile
+infra/mosquitto/data/
+infra/mosquitto/log/
+
+# Node / Build Artifacts
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.next/
+**/.next/
+coverage/
+*.tsbuildinfo
+*.log
+
+# ESP32 Firmware Secrets & PlatformIO Build Cache
+firmware/esp32/.pio/
+firmware/esp32/include/secrets.h
+firmware/esp32/include/ca_cert.h
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
